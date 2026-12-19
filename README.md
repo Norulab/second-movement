@@ -2,7 +2,7 @@
 
 This is Norulab's contribution fork of [Second Movement](https://github.com/joeycastillo/second-movement). Our Méridien dual-time face for Sensor Watch Pro is [proposed upstream](https://github.com/joeycastillo/second-movement/pull/264). The [Norulab guide and browser simulators](https://norulab.com/en/watch-faces/#meridien-sensor-watch) describe the two display variants and the build. The contribution remains under review; physical watch testing is pending.
 
-[Explore Norulab’s Garmin watch faces](https://norulab.com/garmin-watch-faces/).
+On Garmin, the [paid edition of Méridien](https://norulab.com/garmin-watch-faces/meridien/) shows a second time zone with offsets in 15-minute steps. [All Garmin watch faces](https://norulab.com/garmin-watch-faces/).
 
 ---
 
